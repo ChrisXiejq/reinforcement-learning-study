@@ -1,0 +1,9 @@
+numpy
+gymnasium
+ale-py
+gymnasium[atari, accept-rom-license]
+torch
+torchvision
+opencv-python
+Pillow
+tensorboard
